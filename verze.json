@@ -1,6 +1,6 @@
 {
-  "verze": "8",
-  "popis": "U neplátce DPH se v editoru faktury nezobrazuje DPH.",
-  "velikost": 25482254,
-  "sha256": "a2c63d2d12c66350adee4050721f0d6e551eff472d1a231088678c1979c3988e"
+  "verze": "9",
+  "popis": "Oprava: PDF faktury bez QR Platby (bez účtu, platba hotově, zaplaceno).",
+  "velikost": 25480589,
+  "sha256": "b326b92874b1b25e8598db13e2b957c8e3a88bdd39ba7c9f274a70a3269add8a"
 }

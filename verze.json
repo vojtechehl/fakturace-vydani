@@ -1,6 +1,6 @@
 {
-  "verze": "7",
-  "popis": "První verze s aktualizací (menu Program → Aktualizovat…).",
-  "velikost": 25479885,
-  "sha256": "24d3aaaa38e7b4817cbe48301d55edd516e3ad7e5c95457432512e1cefaf4348"
+  "verze": "8",
+  "popis": "U neplátce DPH se v editoru faktury nezobrazuje DPH.",
+  "velikost": 25482254,
+  "sha256": "a2c63d2d12c66350adee4050721f0d6e551eff472d1a231088678c1979c3988e"
 }

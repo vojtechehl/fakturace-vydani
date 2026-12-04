@@ -1,6 +1,6 @@
 {
-  "verze": "9",
-  "popis": "Oprava: PDF faktury bez QR Platby (bez účtu, platba hotově, zaplaceno).",
-  "velikost": 25480589,
-  "sha256": "b326b92874b1b25e8598db13e2b957c8e3a88bdd39ba7c9f274a70a3269add8a"
+  "verze": "10",
+  "popis": "Tlačítko Uložit, přímý tisk na tiskárnu z aplikace, zobrazení chyb.",
+  "velikost": 32822871,
+  "sha256": "1e21d6e9ba6cc3121f1737c8316dcc39965861e67eb095bf65af83cf7d99fe49"
 }

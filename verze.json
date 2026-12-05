@@ -1,6 +1,6 @@
 {
-  "verze": "13",
-  "popis": "Vlastní barevná ikona a Program → Vytvořit zástupce na ploše (jde připnout na hlavní panel).",
-  "velikost": 33674199,
-  "sha256": "9795c12a0602cd11c12fa746176e035ffbece11c613da7aee89ce80dcafafa63"
+  "verze": "14",
+  "popis": "Společný adresář odběratelů s Dodacími listy (Nastavení → Vzhled, odběratelé a zálohy).",
+  "velikost": 33680510,
+  "sha256": "4de3f0324f9c65dea308560f9dc8d1f93f2f49390a913a8aeb88696c1aad0e44"
 }

@@ -1,6 +1,6 @@
 {
-  "verze": "12",
-  "popis": "Faktura vystavená z programu Dodací listy se v seznamu objeví sama.",
-  "velikost": 32828254,
-  "sha256": "d5e5f970007a35df966ceb7e23e4a0c1e4788db42426044fe432144f5ca54766"
+  "verze": "13",
+  "popis": "Vlastní barevná ikona a Program → Vytvořit zástupce na ploše (jde připnout na hlavní panel).",
+  "velikost": 33674199,
+  "sha256": "9795c12a0602cd11c12fa746176e035ffbece11c613da7aee89ce80dcafafa63"
 }

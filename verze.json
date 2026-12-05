@@ -1,6 +1,6 @@
 {
-  "verze": "14",
-  "popis": "Společný adresář odběratelů s Dodacími listy (Nastavení → Vzhled, odběratelé a zálohy).",
-  "velikost": 33680510,
-  "sha256": "4de3f0324f9c65dea308560f9dc8d1f93f2f49390a913a8aeb88696c1aad0e44"
+  "verze": "15",
+  "popis": "Propojení se společným adresářem odběratelů přímo na záložce Odběratelé a v menu Program.",
+  "velikost": 33681287,
+  "sha256": "7fa837698f70ec8e7a48a0b3422dd7da9c8d46d1c816df5cbde39b3abce292c1"
 }

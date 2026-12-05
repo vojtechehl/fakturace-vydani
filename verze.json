@@ -1,6 +1,6 @@
 {
-  "verze": "10",
-  "popis": "Tlačítko Uložit, přímý tisk na tiskárnu z aplikace, zobrazení chyb.",
-  "velikost": 32822871,
-  "sha256": "1e21d6e9ba6cc3121f1737c8316dcc39965861e67eb095bf65af83cf7d99fe49"
+  "verze": "11",
+  "popis": "Jméno a barva v záhlaví (Nastavení → Vzhled) pro rozlišení více spuštěných aplikací.",
+  "velikost": 32826879,
+  "sha256": "7719cca9e0c13c34f0784a7903415e30b4355b36d9eba9e87cb8cecf5b667827"
 }

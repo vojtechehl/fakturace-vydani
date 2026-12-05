@@ -1,6 +1,6 @@
 {
-  "verze": "15",
-  "popis": "Propojení se společným adresářem odběratelů přímo na záložce Odběratelé a v menu Program.",
-  "velikost": 33681287,
-  "sha256": "7fa837698f70ec8e7a48a0b3422dd7da9c8d46d1c816df5cbde39b3abce292c1"
+  "verze": "16",
+  "popis": "Nastavení zase na jedné stránce: databáze odběratelů i zálohy jsou vidět.",
+  "velikost": 33682379,
+  "sha256": "f0be8164dab56878b16a29d40e39642e04e225938bc89a2ed28b7586a112adfe"
 }

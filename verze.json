@@ -1,6 +1,6 @@
 {
-  "verze": "11",
-  "popis": "Jméno a barva v záhlaví (Nastavení → Vzhled) pro rozlišení více spuštěných aplikací.",
-  "velikost": 32826879,
-  "sha256": "7719cca9e0c13c34f0784a7903415e30b4355b36d9eba9e87cb8cecf5b667827"
+  "verze": "12",
+  "popis": "Faktura vystavená z programu Dodací listy se v seznamu objeví sama.",
+  "velikost": 32828254,
+  "sha256": "d5e5f970007a35df966ceb7e23e4a0c1e4788db42426044fe432144f5ca54766"
 }

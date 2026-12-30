@@ -1,6 +1,6 @@
 {
-  "verze": "16",
-  "popis": "Nastavení zase na jedné stránce: databáze odběratelů i zálohy jsou vidět.",
-  "velikost": 33682379,
-  "sha256": "f0be8164dab56878b16a29d40e39642e04e225938bc89a2ed28b7586a112adfe"
+  "verze": "17",
+  "popis": "Nové faktury mají výchozí platbu Hotově (lze změnit v Nastavení → Platby).",
+  "velikost": 33790525,
+  "sha256": "1871dac9ad168be5e733cd893f8cf3cd692ea379df777d29de35b778ad68ae4a"
 }
